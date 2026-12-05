@@ -97,7 +97,7 @@ def ne(b,s,d,a,be,q):
   ms.remove(t[3]);ms.insert(0,t[3])
  a0=a;bm=ms[0]
  for m in ms:
-  v=-ne(ap(b,m),-s,d-1,-be,-a,q if m[2] else q+1)
+  v=-ne(ap(b,m),-s,d-1,-be,-a,0 if m[2] else q+1)
   if v>a:a=v;bm=m
   if a>=be:break
  f=0 if a0<a<be else(1 if a>=be else 2)
